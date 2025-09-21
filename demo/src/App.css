@@ -1,0 +1,168 @@
+.grid {
+    display: grid;
+
+    align-items: center;
+}
+
+.grid-two-cols {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin: auto;
+    width: 80%;
+      display: flex;
+    align-items: center;
+     
+}
+
+.grid-three-cols {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+body {
+    background-color: ransparent;
+}
+
+
+form{
+    place-content: center;
+    place-items: center;
+    margin: auto;
+}
+.input-box {
+    display: flex;
+    padding: 2rem 0rem;
+width: 100%;
+
+    & input {
+        width: 20rem;
+        padding: 0.7rem 1rem;
+        margin-right: 2rem;
+        border: none;
+        box-shadow: rgba(243, 243, 243, 0.35) 0px 4px 5px, rgba(203, 203, 203, 0.12) 0px -12px 30px, rgba(159, 159, 159, 0.12) 0px 4px 6px, rgba(191, 191, 191, 0.17) 0px 12px 13px, rgba(166, 166, 166, 0.09) 0px -3px 5px;
+        font-size: 1rem;
+    }
+}
+
+.btn {
+    /* width: 10rem;
+    height: 2.4rem; */
+    padding: 0.7rem 2rem;
+    background-color: #FF0066;
+    border: none;
+    font-size: 1rem;
+    color: #fff;
+}
+
+.section-post {
+    background-color: #7a7a7a46;
+    width: 100%;
+    height: 100%;
+    padding: 1rem;
+    color: #ffffffa7;
+    overflow: hidden;
+    box-shadow: rgba(243, 243, 243, 0.35) 0px 4px 5px, rgba(203, 203, 203, 0.12) 0px -12px 30px, rgba(159, 159, 159, 0.12) 0px 4px 6px, rgba(191, 191, 191, 0.17) 0px 12px 13px, rgba(166, 166, 166, 0.09) 0px -3px 5px;
+    list-style-position: inside;
+
+    & span {
+        font-weight: 800;
+        color: #fff;
+    }
+& p{
+    margin-top: 0.1rem;
+}
+    & .para {
+        margin: 1rem 0rem;
+    }
+
+}
+
+.btn1 {
+    background-color: #DC143C;
+    padding: 0.2rem 1rem;
+    border: none;
+    color: #fff;
+    margin-right: 1rem;
+}
+
+.btn2 {
+    background-color: #F75270;
+    padding: 0.2rem 1rem;
+    border: none;
+    color: #fff;
+}
+.card{
+    width: 100%;
+}
+@media (width <=1200px){
+.input-field{
+    width: 800px;
+}
+}
+
+@media (width <=1045px){
+.input-box input{
+   width: 200px;
+}
+}
+@media (width <=992px){
+.grid-two-cols {
+    margin: auto;
+    width: 80%;
+    place-items: center;
+    place-content: center;
+    gap: 1rem;
+}
+.btn{
+    width: 100%;
+}
+
+}
+@media (width <=768px){
+.grid-three-cols {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+.grid-two-cols{
+     grid-template-columns: 1fr;
+}
+.section-post{
+    width: 100%;
+    height: 100%;
+}
+.input-box{
+    width: 100%;
+}
+.input-box input{
+   width: 140px;
+}
+}
+@media (width <=576px){
+.grid-three-cols {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+.grid-two-cols{
+     grid-template-columns: 1fr;
+     gap: 0.5rem;
+}
+.section-post{
+    width: 100%;
+    height: 100%;
+}
+
+.input-box input{
+   width: 100px;
+ }
+.btn{
+    width: 30%;
+}
+}
+
+@media (width <=500px){
+.input-box input{
+   width: 80px;
+   font-size: 0.7rem;
+   padding: 0.7rem 0.9rem;
+ }
+}
