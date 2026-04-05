@@ -4,12 +4,13 @@ import axios from "axios"
  })
 
 //  get methods
+
 export const getPost = ()=>{
 return api.get("/posts")
 }
 
 // delete method
-export const deletePost =(id)=>{ //here we get the data which data we have to delete
+export const deletePost =(id)=>{
    return api.delete(`/posts/${id}`)
 }
 
